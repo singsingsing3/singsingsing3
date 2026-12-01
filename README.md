@@ -1,7 +1,7 @@
 <div align="center">
   <!-- Typing SVG -->
   
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=58FAF4&font=Kanit&lines=Welcome+to+my+GitHub!;Thank+you+for+visiting!&size=30)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=2ECC71&font=Kanit&lines=Welcome+to+my+GitHub!;Thank+you+for+visiting!&size=30)](https://git.io/typing-svg)
 
   <!-- 관심 분야 제목 -->
   <h3 align="center">✨ I'm Interested In... ✨</h3>
